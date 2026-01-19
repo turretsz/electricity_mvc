@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:mydb # Ket noi toi H2 Database
+    username: sa
+    password: password
+    driverClassName: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update # Tu dong tao va cap nhat cau truc bang
+    show-sql: true # Hien sql trong console log
+  h2:
+    console:
+      enabled: true # Truy cap H2 Console: http://localhost:8080/h2-console
